@@ -3,3 +3,8 @@
 *.key
 id_rsa
 id_rsa.pubterraform-aws-two-tier-architecture/modules/key/carel_key
+terraform-aws-two-tier-architecture/modules/key/carel_key
+terraform-aws-two-tier-architecture/modules/key/carel_key.pub
+*.pem
+*.key
+*.pub
