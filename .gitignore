@@ -1,0 +1,5 @@
+# SSH Keys
+*.pem
+*.key
+id_rsa
+id_rsa.pubterraform-aws-two-tier-architecture/modules/key/carel_key
